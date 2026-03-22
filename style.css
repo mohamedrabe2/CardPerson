@@ -1,0 +1,75 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+@font-face {
+  font-family: "Inter";
+  src: url("./fonts/static/Inter-Regular.ttf");
+  font-weight: 600;
+}
+@font-face {
+  font-family: "Inter";
+  src: url("./fonts/static/Inter-SemiBold.ttf");
+  font-weight: 700;
+}
+@font-face {
+  font-family: "Inter";
+  src: url("./fonts/static/Inter-Bold.ttf");
+  font-weight: 800;
+}
+body {
+  background-color: #111;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: "Inter";
+}
+.social-card {
+  background-color: #222;
+  padding: 20px;
+  text-align: center;
+  border-radius: 10px;
+  width: 320px;
+}
+.social-card img {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  margin-top: 15px;
+  margin-bottom: 15px;
+}
+.user-card h2 {
+  color: white;
+  margin-bottom: 0;
+  font-size: 22px;
+}
+.user-card h5 {
+  color: #cae00f;
+  font-size: 12px;
+  margin-top: 10px;
+  margin-bottom: 15px;
+}
+.social-card q {
+  color: white;
+  font-size: 12px;
+}
+.links > div {
+  width: 100%;
+  background-color: #333;
+  margin: 15px auto 0;
+  padding: 10px 0;
+  border-radius: 6px;
+  transition: 0.3s;
+}
+.links > div > a {
+  color: white;
+  font-weight: bold;
+  font-size: 15px;
+  text-decoration: none;
+  display: block;
+}
+.links > div:hover {
+  background-color: #cae00f;
+}
